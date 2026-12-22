@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "hotdogg",
     "codename_alt": "OnePlus7TProNR",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/hotdogg.webp",
     "active": false,
     "version": "twelve",
     "release": "monthly",

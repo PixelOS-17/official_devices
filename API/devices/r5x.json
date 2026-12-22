@@ -6,6 +6,7 @@
     "vendor": "Realme",
     "codename": "r5x",
     "codename_alt": "r5x",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/r5x.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

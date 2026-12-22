@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "d2x",
     "codename_alt": "d2x",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/d2s.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

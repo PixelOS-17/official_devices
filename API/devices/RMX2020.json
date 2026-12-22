@@ -7,6 +7,7 @@
     "vendor": "Realme",
     "codename": "RMX2020",
     "codename_alt": "RMX2020",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/RMX2020.webp",
     "active": false,
     "version": "sixteen",
     "release": "monthly",

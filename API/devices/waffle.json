@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "waffle",
     "codename_alt": "waffle",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/waffle.webp",
     "active": true,
     "version": "sixteen",
     "release": "monthly",

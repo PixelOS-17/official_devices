@@ -6,6 +6,7 @@
     "vendor": "Realme",
     "codename": "nemo",
     "codename_alt": "RMX2001/RMX2002/RMX2003",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/nemo.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

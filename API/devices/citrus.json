@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "citrus",
     "codename_alt": "citrus",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/citrus.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

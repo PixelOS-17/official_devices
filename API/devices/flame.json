@@ -6,6 +6,7 @@
     "vendor": "Google",
     "codename": "flame",
     "codename_alt": "flame",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/floral.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

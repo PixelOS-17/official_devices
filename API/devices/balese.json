@@ -6,6 +6,7 @@
     "vendor": "Realme",
     "codename": "balese",
     "codename_alt": "balese",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/balese.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

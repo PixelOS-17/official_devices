@@ -6,6 +6,7 @@
     "vendor": "Realme",
     "codename": "lunaa",
     "codename_alt": "lunaa",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/lunaa.webp",
     "active": false,
     "version": "sixteen",
     "release": "monthly",

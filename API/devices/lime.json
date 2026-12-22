@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "lime",
     "codename_alt": "lime/pomelo/lemon",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/lime.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "mido",
     "codename_alt": "mido",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/mido.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

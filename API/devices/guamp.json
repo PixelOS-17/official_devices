@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "guamp",
     "codename_alt": "guamp",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/guamp.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

@@ -6,6 +6,7 @@
     "vendor": "Nothing",
     "codename": "Spacewar",
     "codename_alt": "A063",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/Spacewar.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

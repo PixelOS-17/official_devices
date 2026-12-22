@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "crownlte",
     "codename_alt": "crownlte",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/crownlte.webp",
     "active": false,
     "version": "twelve",
     "release": "monthly",

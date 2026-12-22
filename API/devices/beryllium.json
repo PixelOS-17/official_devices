@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "beryllium",
     "codename_alt": "beryllium",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/beryllium.webp",
     "active": false,
     "version": "fifteen",
     "release": "monthly",

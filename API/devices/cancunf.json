@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "cancunf",
     "codename_alt": "cancunf",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/cancunf.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

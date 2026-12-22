@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "garnet",
     "codename_alt": "garnet",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/garnet.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

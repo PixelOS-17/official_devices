@@ -6,6 +6,7 @@
     "vendor": "Asus",
     "codename": "X01BD",
     "codename_alt": "",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/X01BD.webp",
     "active": true,
     "version": "sixteen",
     "release": "monthly",

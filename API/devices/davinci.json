@@ -7,6 +7,7 @@
     "vendor": "Xiaomi",
     "codename": "davinci",
     "codename_alt": "davinci/davinciin",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/davinci.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

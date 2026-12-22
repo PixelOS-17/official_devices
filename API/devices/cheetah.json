@@ -6,6 +6,7 @@
     "vendor": "Google",
     "codename": "cheetah",
     "codename_alt": "cheetah",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/cheetah.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

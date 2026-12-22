@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "cupid",
     "codename_alt": "cupid",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/cupid.webp",
     "active": false,
     "version": "fifteen",
     "release": "monthly",

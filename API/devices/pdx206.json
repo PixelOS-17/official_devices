@@ -6,6 +6,7 @@
     "vendor": "Sony",
     "codename": "pdx206",
     "codename_alt": "pdx206",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/pdx206.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

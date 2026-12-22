@@ -6,6 +6,7 @@
     "vendor": "Realme",
     "codename": "spaced",
     "codename_alt": "spaced",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/spaced.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

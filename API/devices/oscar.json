@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "oscar",
     "codename_alt": "oscar",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/oscar.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

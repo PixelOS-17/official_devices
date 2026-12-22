@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "tundra",
     "codename_alt": "tundra",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/tundra.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

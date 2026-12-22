@@ -6,6 +6,7 @@
     "vendor": "Realme",
     "codename": "bitra",
     "codename_alt": "bitra",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/bitra.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

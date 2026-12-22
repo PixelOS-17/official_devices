@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "alioth",
     "codename_alt": "alioth/aliothin",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/alioth.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

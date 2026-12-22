@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "sky",
     "codename_alt": "sky/skyin",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/sky.webp",
     "active": false,
     "version": "fifteen",
     "release": "monthly",

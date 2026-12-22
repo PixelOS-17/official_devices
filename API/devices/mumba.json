@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "mumba",
     "codename_alt": "mumba",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/mumba.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

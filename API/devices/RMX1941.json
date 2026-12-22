@@ -6,6 +6,7 @@
     "vendor": "Realme",
     "codename": "RMX1941",
     "codename_alt": "RMX1941",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/RMX1941.webp",
     "active": false,
     "version": "twelve",
     "release": "monthly",

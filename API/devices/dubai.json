@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "dubai",
     "codename_alt": "dubai",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/dubai.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

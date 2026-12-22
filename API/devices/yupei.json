@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "yupei",
     "codename_alt": "yupei",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/yupei.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

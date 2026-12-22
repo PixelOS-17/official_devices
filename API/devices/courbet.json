@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "courbet",
     "codename_alt": "courbet/courbetin",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/courbet.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

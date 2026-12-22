@@ -6,6 +6,7 @@
     "vendor": "10or",
     "codename": "G",
     "codename_alt": "G",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/G.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

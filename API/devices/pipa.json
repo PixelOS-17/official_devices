@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "pipa",
     "codename_alt": "pipa",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/pipa.webp",
     "active": true,
     "version": "sixteen",
     "release": "monthly",

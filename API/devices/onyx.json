@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "onyx",
     "codename_alt": "onyx",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/onyx.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

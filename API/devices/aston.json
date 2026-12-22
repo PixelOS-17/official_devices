@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "aston",
     "codename_alt": "aston",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/aston.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

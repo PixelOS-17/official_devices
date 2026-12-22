@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "d1",
     "codename_alt": "d1",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/d1.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

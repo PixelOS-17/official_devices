@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "benz",
     "codename_alt": "benz",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/benz.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

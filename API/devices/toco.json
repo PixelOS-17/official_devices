@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "toco",
     "codename_alt": "toco",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/toco.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

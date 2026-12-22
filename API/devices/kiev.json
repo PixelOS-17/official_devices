@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "kiev",
     "codename_alt": "kiev",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/kiev.webp",
     "active": true,
     "version": "sixteen",
     "release": "monthly",

@@ -6,6 +6,7 @@
     "vendor": "Micromax",
     "codename": "yogurt",
     "codename_alt": "yogurt",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/yogurt.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

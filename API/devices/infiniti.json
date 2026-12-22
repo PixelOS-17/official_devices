@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "infiniti",
     "codename_alt": "infiniti",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/infiniti.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

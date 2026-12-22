@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "grus",
     "codename_alt": "grus",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/grus.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

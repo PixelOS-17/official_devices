@@ -6,6 +6,7 @@
     "vendor": "Realme",
     "codename": "porsche",
     "codename_alt": "porsche",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/porsche.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

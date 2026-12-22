@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "f62",
     "codename_alt": "f62/m62",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/f62.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

@@ -6,6 +6,7 @@
     "vendor": "Sony",
     "codename": "pdx224",
     "codename_alt": "pdx224",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/pdx224.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

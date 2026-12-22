@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "vayu",
     "codename_alt": "vayu/bhima",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/vayu.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "diting",
     "codename_alt": "diting",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/diting.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

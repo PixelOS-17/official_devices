@@ -6,6 +6,7 @@
     "vendor": "Google",
     "codename": "panther",
     "codename_alt": "panther",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/panther.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

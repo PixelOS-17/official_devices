@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "peridot",
     "codename_alt": "peridot",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/peridot.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

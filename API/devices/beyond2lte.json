@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "beyond2lte",
     "codename_alt": "beyond2lte",
+    "image": "https://raw.githubusercontent.com/PixelOS-CI/blog_assets/main/assets/devices/beyond2lte.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",
