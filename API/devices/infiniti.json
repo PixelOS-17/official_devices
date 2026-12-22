@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "infiniti",
     "codename_alt": "infiniti",
+    "image": "images/infiniti.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

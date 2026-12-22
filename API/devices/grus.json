@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "grus",
     "codename_alt": "grus",
+    "image": "images/grus.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

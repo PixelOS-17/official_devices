@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "dubai",
     "codename_alt": "dubai",
+    "image": "images/dubai.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

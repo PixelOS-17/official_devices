@@ -6,6 +6,7 @@
     "vendor": "Sony",
     "codename": "pdx206",
     "codename_alt": "pdx206",
+    "image": "images/pdx206.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

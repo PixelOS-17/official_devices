@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "d1x",
     "codename_alt": "d1x",
+    "image": "images/d1.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

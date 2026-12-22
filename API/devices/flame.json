@@ -6,6 +6,7 @@
     "vendor": "Google",
     "codename": "flame",
     "codename_alt": "flame",
+    "image": "images/floral.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

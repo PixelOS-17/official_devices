@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "waffle",
     "codename_alt": "waffle",
+    "image": "images/waffle.webp",
     "active": true,
     "version": "sixteen",
     "release": "monthly",

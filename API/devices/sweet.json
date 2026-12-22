@@ -7,6 +7,7 @@
     "vendor": "Xiaomi",
     "codename": "sweet",
     "codename_alt": "sweet/sweetin",
+    "image": "images/sweet.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

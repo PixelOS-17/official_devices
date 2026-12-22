@@ -6,6 +6,7 @@
     "vendor": "OnePlus",
     "codename": "hotdog",
     "codename_alt": "OnePlus7TPro",
+    "image": "images/guacamole.webp",
     "active": false,
     "version": "twelve",
     "release": "monthly",

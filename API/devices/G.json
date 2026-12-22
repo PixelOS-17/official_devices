@@ -6,6 +6,7 @@
     "vendor": "10or",
     "codename": "G",
     "codename_alt": "G",
+    "image": "images/G.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

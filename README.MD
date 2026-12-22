@@ -5,6 +5,7 @@
 ## API format
 
 - `API/devices/<codename>.json` lists its maintainers by GitHub handle in `maintainers`.
+  - `image` (optional): picture of the device on a transparent background, relative to `API/`, e.g. `images/aston.webp`. Devices that look the same can share one. The website shows a generic mockup when it is missing.
 - `API/team.json` holds everyone's details, keyed by `github`. Optional fields:
   - `core`: `true` for core team members.
   - `former`: `true` for people who have left the team (core members and maintainers alike).

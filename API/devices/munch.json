@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "munch",
     "codename_alt": "munch",
+    "image": "images/munch.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "marble",
     "codename_alt": "marble/marblein",
+    "image": "images/marble.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

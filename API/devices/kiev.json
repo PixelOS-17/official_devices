@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "kiev",
     "codename_alt": "kiev",
+    "image": "images/kiev.webp",
     "active": true,
     "version": "sixteen",
     "release": "monthly",

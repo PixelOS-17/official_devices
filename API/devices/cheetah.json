@@ -6,6 +6,7 @@
     "vendor": "Google",
     "codename": "cheetah",
     "codename_alt": "cheetah",
+    "image": "images/cheetah.webp",
     "active": false,
     "version": "thirteen",
     "release": "monthly",

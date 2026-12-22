@@ -7,6 +7,7 @@
     "vendor": "Xiaomi",
     "codename": "davinci",
     "codename_alt": "davinci/davinciin",
+    "image": "images/davinci.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

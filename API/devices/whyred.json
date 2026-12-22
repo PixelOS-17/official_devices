@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "whyred",
     "codename_alt": "whyred",
+    "image": "images/whyred.webp",
     "active": false,
     "version": "twelve",
     "release": "monthly",

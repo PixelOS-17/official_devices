@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "gauguin",
     "codename_alt": "gauguin",
+    "image": "images/gauguin.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

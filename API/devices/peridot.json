@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "peridot",
     "codename_alt": "peridot",
+    "image": "images/peridot.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

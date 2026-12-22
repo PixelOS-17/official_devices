@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "zeus",
     "codename_alt": "zeus",
+    "image": "images/zeus.webp",
     "active": true,
     "version": "sixteen",
     "release": "monthly",

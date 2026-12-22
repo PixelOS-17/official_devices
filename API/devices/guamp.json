@@ -6,6 +6,7 @@
     "vendor": "Motorola",
     "codename": "guamp",
     "codename_alt": "guamp",
+    "image": "images/guamp.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

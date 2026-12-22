@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "lisa",
     "codename_alt": "lisa",
+    "image": "images/lisa.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

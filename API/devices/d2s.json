@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "d2s",
     "codename_alt": "d2s",
+    "image": "images/d2s.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

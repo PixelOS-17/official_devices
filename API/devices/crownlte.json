@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "crownlte",
     "codename_alt": "crownlte",
+    "image": "images/crownlte.webp",
     "active": false,
     "version": "twelve",
     "release": "monthly",

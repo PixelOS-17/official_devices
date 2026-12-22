@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "beyond1lte",
     "codename_alt": "beyond1lte",
+    "image": "images/beyond1lte.webp",
     "active": false,
     "version": "fourteen",
     "release": "monthly",

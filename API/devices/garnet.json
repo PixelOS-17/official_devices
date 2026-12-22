@@ -6,6 +6,7 @@
     "vendor": "Xiaomi",
     "codename": "garnet",
     "codename_alt": "garnet",
+    "image": "images/garnet.webp",
     "active": true,
     "version": "seventeen",
     "release": "monthly",

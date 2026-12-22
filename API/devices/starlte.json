@@ -6,6 +6,7 @@
     "vendor": "Samsung",
     "codename": "starlte",
     "codename_alt": "starlte",
+    "image": "images/starlte.webp",
     "active": false,
     "version": "twelve",
     "release": "monthly",
